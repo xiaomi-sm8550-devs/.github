@@ -28,6 +28,12 @@
       <td align="center">lolipuru</td>
     </tr>
     <tr>
+      <td align="center"><strong>Ishtar</strong></td>
+      <td align="center">Xiaomi 13 Ultra</td>
+      <td align="center">Xiaomi</td>
+      <td align="center">hiper25 & William_sadoyui</td>
+    </tr>
+    <tr>
       <td align="center"><strong>Nuwa</strong></td>
       <td align="center">Xiaomi 13 Pro</td>
       <td align="center">Xiaomi</td>
